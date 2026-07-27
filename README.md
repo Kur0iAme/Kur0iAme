@@ -1,5 +1,5 @@
 <h1 align="center">Hi there, I'm NoExxxit 👋</h1>
-<h3 align="center">DevOps / Cloud Engineer in progress</h3>
+<h3 align="center">Cloud Engineer in progress</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=REZONAZERO&label=Profile%20views&color=0e75b6&style=flat" alt="REZONAZERO" />
@@ -12,7 +12,7 @@
 
 ### 👨‍💻 About Me
 
-I'm a passionate **DevOps / Cloud Engineer** with a strong focus on automation, cloud infrastructure, and Infrastructure as Code.  
+I'm a passionate **Cloud Engineer** with a strong focus on automation, cloud infrastructure, and Infrastructure as Code.  
 My journey started with Linux, Bash, and Python, and now I'm diving deep into Terraform, AWS, Docker, and CI/CD.
 
 - 🔭 I’m currently working on: **Terraform modules** and **AWS hands-on labs**.
