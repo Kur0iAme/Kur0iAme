@@ -49,7 +49,6 @@ My journey started with Linux, Bash, and Python, and now I'm diving deep into Te
 
 - **[Terraform Modules Collection](https://github.com/REZONAZERO/terraform-modules)** — A collection of Terraform modules showcasing `dynamic`, `for_each`, `flatten`, and AWS integrations. Includes live examples.
 - **[Kibana + Docker Compose](https://github.com/REZONAZERO/dcape-app-kibana)** — Quick setup for Kibana and Elasticsearch using Docker Compose (learned in one day).
-- *(add more if you have)*
 
 ---
 
